@@ -1,0 +1,610 @@
+{
+ "puzzles": [
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p01.png",
+   "level": 0,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      44,
+      213,
+      204,
+      330
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      1172,
+      816,
+      1275,
+      961
+     ],
+     "hue": 177
+    },
+    {
+     "type": "copy",
+     "box": [
+      119,
+      67,
+      280,
+      184
+     ],
+     "to": [
+      100,
+      527
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      776,
+      677,
+      988,
+      877
+     ],
+     "factor": 1.55
+    },
+    {
+     "type": "remove",
+     "box": [
+      1312,
+      743,
+      1443,
+      895
+     ]
+    }
+   ],
+   "scene": "classroom/day/sunny"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p02.png",
+   "level": 0,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      1320,
+      804,
+      1451,
+      956
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      1190,
+      704,
+      1266,
+      918
+     ],
+     "hue": 134
+    },
+    {
+     "type": "copy",
+     "box": [
+      583,
+      850,
+      685,
+      994
+     ],
+     "to": [
+      1000,
+      848
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      257,
+      790,
+      486,
+      913
+     ],
+     "factor": 1.55
+    },
+    {
+     "type": "remove",
+     "box": [
+      758,
+      726,
+      962,
+      816
+     ]
+    }
+   ],
+   "scene": "classroom/day/sunny"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p03.png",
+   "level": 0,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      313,
+      531,
+      524,
+      747
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      575,
+      373,
+      736,
+      490
+     ],
+     "hue": 165
+    },
+    {
+     "type": "copy",
+     "box": [
+      340,
+      223,
+      494,
+      369
+     ],
+     "to": [
+      1431,
+      68
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      1137,
+      108,
+      1291,
+      254
+     ],
+     "factor": 1.55
+    },
+    {
+     "type": "remove",
+     "box": [
+      1494,
+      822,
+      1710,
+      893
+     ]
+    }
+   ],
+   "scene": "beach/day/cloudy"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p04.png",
+   "level": 1,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      1564,
+      157,
+      1724,
+      273
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      1412,
+      785,
+      1624,
+      986
+     ],
+     "hue": -114
+    },
+    {
+     "type": "copy",
+     "box": [
+      839,
+      116,
+      1029,
+      228
+     ],
+     "to": [
+      301,
+      194
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      521,
+      762,
+      623,
+      907
+     ],
+     "hue": 145
+    },
+    {
+     "type": "scale",
+     "box": [
+      898,
+      299,
+      1052,
+      445
+     ],
+     "factor": 1.4
+    }
+   ],
+   "scene": "park/day/cloudy"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p05.png",
+   "level": 1,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      546,
+      214,
+      700,
+      359
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      226,
+      752,
+      436,
+      869
+     ],
+     "hue": 147
+    },
+    {
+     "type": "copy",
+     "box": [
+      740,
+      291,
+      894,
+      436
+     ],
+     "to": [
+      755,
+      52
+     ]
+    },
+    {
+     "type": "flip",
+     "box": [
+      680,
+      873,
+      885,
+      962
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      1078,
+      48,
+      1269,
+      159
+     ],
+     "factor": 1.4
+    }
+   ],
+   "scene": "street/day/sunny"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p06.png",
+   "level": 1,
+   "edits": [
+    {
+     "type": "remove",
+     "box": [
+      342,
+      495,
+      503,
+      612
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      129,
+      391,
+      283,
+      536
+     ],
+     "hue": -137
+    },
+    {
+     "type": "copy",
+     "box": [
+      892,
+      674,
+      968,
+      888
+     ],
+     "to": [
+      1520,
+      745
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      26,
+      144,
+      187,
+      260
+     ],
+     "hue": 121
+    },
+    {
+     "type": "scale",
+     "box": [
+      1041,
+      718,
+      1179,
+      847
+     ],
+     "factor": 1.4
+    }
+   ],
+   "scene": "classroom/day/sunny"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p07.png",
+   "level": 2,
+   "edits": [
+    {
+     "type": "recolor",
+     "box": [
+      99,
+      67,
+      236,
+      197
+     ],
+     "hue": -82
+    },
+    {
+     "type": "flip",
+     "box": [
+      793,
+      837,
+      925,
+      989
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      204,
+      459,
+      415,
+      675
+     ],
+     "factor": 1.27
+    },
+    {
+     "type": "remove",
+     "box": [
+      1545,
+      324,
+      1736,
+      436
+     ]
+    },
+    {
+     "type": "copy",
+     "box": [
+      428,
+      861,
+      546,
+      980
+     ],
+     "to": [
+      579,
+      833
+     ]
+    }
+   ],
+   "scene": "beach/night/cloudy"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p08.png",
+   "level": 2,
+   "edits": [
+    {
+     "type": "recolor",
+     "box": [
+      845,
+      344,
+      1036,
+      455
+     ],
+     "hue": -82
+    },
+    {
+     "type": "flip",
+     "box": [
+      846,
+      174,
+      1037,
+      285
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      1090,
+      741,
+      1229,
+      870
+     ],
+     "factor": 1.27
+    },
+    {
+     "type": "remove",
+     "box": [
+      18,
+      860,
+      196,
+      987
+     ]
+    },
+    {
+     "type": "copy",
+     "box": [
+      678,
+      829,
+      780,
+      973
+     ],
+     "to": [
+      505,
+      775
+     ]
+    }
+   ],
+   "scene": "street/sunset/sunny"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p09.png",
+   "level": 3,
+   "edits": [
+    {
+     "type": "recolor",
+     "box": [
+      1074,
+      774,
+      1201,
+      911
+     ],
+     "hue": -45
+    },
+    {
+     "type": "flip",
+     "box": [
+      1052,
+      273,
+      1242,
+      385
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      40,
+      791,
+      256,
+      862
+     ],
+     "factor": 1.18
+    },
+    {
+     "type": "remove",
+     "box": [
+      800,
+      228,
+      961,
+      344
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      828,
+      706,
+      1040,
+      907
+     ],
+     "hue": 39
+    }
+   ],
+   "scene": "garden/sunset/cloudy"
+  },
+  {
+   "image": "/tmp/claude-0/-home-claude-moontales-videos/927fe66e-92c5-5b19-92da-4adbd553e321/scratchpad/spotimg/spot-the-difference-4_p10.png",
+   "level": 3,
+   "edits": [
+    {
+     "type": "recolor",
+     "box": [
+      98,
+      249,
+      253,
+      394
+     ],
+     "hue": -53
+    },
+    {
+     "type": "flip",
+     "box": [
+      929,
+      712,
+      1067,
+      841
+     ]
+    },
+    {
+     "type": "scale",
+     "box": [
+      170,
+      450,
+      324,
+      595
+     ],
+     "factor": 1.18
+    },
+    {
+     "type": "remove",
+     "box": [
+      1146,
+      700,
+      1222,
+      913
+     ]
+    },
+    {
+     "type": "recolor",
+     "box": [
+      1527,
+      827,
+      1630,
+      971
+     ],
+     "hue": 45
+    }
+   ],
+   "scene": "classroom/day/sunny"
+  }
+ ],
+ "slug": "spot-the-difference-4",
+ "name": "Spot the Difference",
+ "title": "Spot the Difference 4: Easy to Impossible 🔎 10 New Puzzles | How Far Can You Get?",
+ "about": "10 NEW spot the difference puzzles, from easy to impossible! Find the 5 differences between the two pictures.",
+ "thumb_top": "SPOT THE DIFFERENCE 4",
+ "thumb_bottom": "10 PUZZLES · EASY TO IMPOSSIBLE",
+ "ar": "ابحث عن الاختلافات الخمسة بين الصورتين — من السهل إلى المستحيل!",
+ "fr": "Trouve les 5 différences entre les deux images — du plus facile à l'impossible !",
+ "hashtags": "#SpotTheDifference #FindTheDifference #Puzzle #BrainGames",
+ "tags": [
+  "spot the difference",
+  "find the difference",
+  "spot 5 differences",
+  "picture puzzle",
+  "brain games",
+  "visual puzzle",
+  "easy to impossible",
+  "spot the difference 4",
+  "QuizNado07",
+  "ابحث عن الاختلاف",
+  "أوجد الفرق",
+  "ألغاز الصور",
+  "trouve les différences",
+  "jeu des 7 erreurs",
+  "jeu des différences"
+ ],
+ "teaser": {
+  "puzzle": 6,
+  "title": "Nobody Finds All 5 In The Last One 👀 Answer In The Full Video! #shorts"
+ }
+}
