@@ -1,0 +1,385 @@
+{
+ "name": "Spelling Test 4",
+ "header": "Spelling test",
+ "noun": "words",
+ "read_options": false,
+ "spoken_cycle": [
+  "Which word is spelled correctly?",
+  "Which spelling is right?",
+  "And this one?",
+  "Which one is correct?"
+ ],
+ "title": "Spelling Test 4: Easy to Impossible 🧠 32 New Words | Can You Beat Level 32?",
+ "about": "32 NEW English words, from easy to impossible. Which spelling is correct?",
+ "thumb": {
+  "top": "SPELLING TEST 4",
+  "card": [
+   "Albequerque?",
+   "Albuquerque?"
+  ]
+ },
+ "ar": "اختبار الإملاء الإنجليزي 4 من السهل إلى المستحيل — 32 كلمة جديدة!",
+ "fr": "Test d'orthographe anglaise 4 du plus facile à l'impossible — 32 nouveaux mots !",
+ "hashtags": "#SpellingTest #EnglishTest #LearnEnglish #EnglishQuiz",
+ "tags": [
+  "spelling test",
+  "english spelling",
+  "spelling test 4",
+  "commonly misspelled words",
+  "english test",
+  "easy to impossible",
+  "learn english",
+  "english quiz",
+  "QuizNado07",
+  "الاملاء بالانجليزي",
+  "اختبار اللغة الانجليزية",
+  "تعلم الانجليزية",
+  "orthographe anglaise",
+  "test d'anglais",
+  "quiz anglais"
+ ],
+ "levels": [
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "February",
+     "Febuary",
+     "Februery"
+    ],
+    "February",
+    "Feb-RU-ary: don't forget the first R!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "freind",
+     "friend",
+     "frend"
+    ],
+    "friend",
+    "I before E: fr-IE-nd."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "cood",
+     "culd",
+     "could"
+    ],
+    "could",
+    "C-O-U-L-D: the L is silent."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "tommorow",
+     "tomorrow",
+     "tomorow"
+    ],
+    "tomorrow",
+    "One M, double R: to-MO-RRow."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "beautifull",
+     "beutiful",
+     "beautiful"
+    ],
+    "beautiful",
+    "B-E-A-U-tiful, and only one L."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "library",
+     "libary",
+     "librery"
+    ],
+    "library",
+    "Lib-RAR-y: don't forget the first R!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "iland",
+     "ilend",
+     "island"
+    ],
+    "island",
+    "The S is silent: I-S-land."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Chrismas",
+     "Christmas",
+     "Christmes"
+    ],
+    "Christmas",
+    "Christ + mas: the T is silent."
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "address",
+     "adress",
+     "addres"
+    ],
+    "address",
+    "Double D, double S."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "calender",
+     "calendar",
+     "calandar"
+    ],
+    "calendar",
+    "It ends with -AR: calend-AR."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "goverment",
+     "govermant",
+     "government"
+    ],
+    "government",
+    "Govern + ment: keep the N!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "restaurent",
+     "restaurant",
+     "resturant"
+    ],
+    "restaurant",
+    "Rest-AU-r-ANT."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "wierd",
+     "weerd",
+     "weird"
+    ],
+    "weird",
+    "Weird breaks the I-before-E rule!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "separate",
+     "seperate",
+     "separete"
+    ],
+    "separate",
+    "There's A RAT in sep-ARAT-e!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "neccessary",
+     "necesary",
+     "necessary"
+    ],
+    "necessary",
+    "One C, double S: ne-C-eSS-ary."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "definately",
+     "definitely",
+     "definitly"
+    ],
+    "definitely",
+    "Defin-ITE-ly, like finite."
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "rhythm",
+     "rythm",
+     "rhythym"
+    ],
+    "rhythm",
+    "R-H-Y-T-H-M: no A, E, I, O or U!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "embarass",
+     "embarrass",
+     "embarras"
+    ],
+    "embarrass",
+    "Double R and double S."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "rhinocerous",
+     "rhinoseros",
+     "rhinoceros"
+    ],
+    "rhinoceros",
+    "Rhino-C-er-OS, not -ous."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "questionaire",
+     "questionnaire",
+     "questionnare"
+    ],
+    "questionnaire",
+    "Double N: question-N-aire."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "accomodate",
+     "acommodate",
+     "accommodate"
+    ],
+    "accommodate",
+    "Double C and double M."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "occurrence",
+     "occurence",
+     "ocurrence"
+    ],
+    "occurrence",
+    "Double C, double R, then -ENCE."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "entrepeneur",
+     "entreprenuer",
+     "entrepreneur"
+    ],
+    "entrepreneur",
+    "Entre-PRE-neur, from French."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "pronounciation",
+     "pronunciation",
+     "pronunciasion"
+    ],
+    "pronunciation",
+    "Pro-NUN-ciation: no O after the first N!"
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "playwrite",
+     "playright",
+     "playwright"
+    ],
+    "playwright",
+    "A wright is a maker, like a shipwright."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "lieutenant",
+     "lieutenent",
+     "leutenant"
+    ],
+    "lieutenant",
+    "LIEU-ten-ANT, from French."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "colonnel",
+     "colonel",
+     "colonal"
+    ],
+    "colonel",
+    "Said 'kernel', spelled C-O-L-O-N-E-L!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "florescent",
+     "flourescent",
+     "fluorescent"
+    ],
+    "fluorescent",
+    "FLUOR-escent, like fluoride."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Sagittarius",
+     "Sagitarius",
+     "Saggitarius"
+    ],
+    "Sagittarius",
+    "One G, double T: Sa-G-iTT-arius."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Conneticut",
+     "Connecticut",
+     "Connecticutt"
+    ],
+    "Connecticut",
+    "Con-NECT-icut: a silent C in the middle!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "hors d'oeuvre",
+     "hors d'ouvre",
+     "horse d'oeuvre"
+    ],
+    "hors d'oeuvre",
+    "From French: HORS d'OEUVRE."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Albequerque",
+     "Albuquerqe",
+     "Albuquerque"
+    ],
+    "Albuquerque",
+    "Al-BU-QUER-QUE."
+   ]
+  ]
+ ],
+ "slug": "spelling-test-4-easy-impossible",
+ "teaser": {
+  "picks": [
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "title": "Nobody Spells The Last One Right 😳 Answer In The Full Video! #shorts"
+ }
+}
