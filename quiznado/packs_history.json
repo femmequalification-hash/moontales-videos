@@ -62,6 +62,12 @@
    "date": "2026-12-01",
    "theme": "Spelling Test",
    "slug": "spelling-test-4-easy-impossible"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "Find The Odd Letter",
+   "slug": "find-the-odd-letter-30-levels",
+   "note": "made by hand in chat (oddletter.py long seed 31 + same-time Short)"
   }
  ]
 }
