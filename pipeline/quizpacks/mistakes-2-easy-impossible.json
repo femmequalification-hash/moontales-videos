@@ -1,0 +1,386 @@
+{
+ "name": "Common English Mistakes 2",
+ "header": "Which is correct?",
+ "noun": "questions",
+ "read_options": true,
+ "spoken_cycle": [
+  "Which one is correct?",
+  "Which sentence is correct?",
+  "And this one?",
+  "Which one is right?"
+ ],
+ "title": "Common English Mistakes 2: Easy to Impossible ❌ 32 New Questions | Nobody Passes Level 32",
+ "about": "32 NEW common English mistakes, from easy to impossible. Which sentence is correct?",
+ "thumb": {
+  "top": "ENGLISH MISTAKES 2",
+  "card": [
+   "\"Yesterday I laid in bed\"",
+   "or",
+   "\"I lay in bed\"?"
+  ]
+ },
+ "ar": "أخطاء شائعة في اللغة الإنجليزية 2 من السهل إلى المستحيل — 32 سؤالا جديدا!",
+ "fr": "Les erreurs d'anglais les plus courantes 2, du plus facile à l'impossible — 32 nouvelles questions !",
+ "hashtags": "#EnglishMistakes #EnglishTest #LearnEnglish #EnglishGrammar",
+ "tags": [
+  "common english mistakes",
+  "english mistakes 2",
+  "which one is correct",
+  "english grammar test",
+  "easy to impossible",
+  "english test",
+  "learn english",
+  "english quiz",
+  "QuizNado07",
+  "أخطاء شائعة في الانجليزية",
+  "اختبار اللغة الانجليزية",
+  "تعلم الانجليزية",
+  "erreurs en anglais",
+  "test d'anglais",
+  "grammaire anglaise"
+ ],
+ "levels": [
+  [
+   [
+    "Which one is correct?",
+    [
+     "She don't like milk.",
+     "She doesn't like milk.",
+     "She not like milk."
+    ],
+    "She doesn't like milk.",
+    "He/she/it: doesn't + base verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I am agree.",
+     "I agree.",
+     "I am agreeing."
+    ],
+    "I agree.",
+    "Agree is a verb: no 'am' before it."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He can sings.",
+     "He can sing.",
+     "He can to sing."
+    ],
+    "He can sing.",
+    "After can, use the base verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I have 20 years.",
+     "I am 20 years old.",
+     "I have 20 years old."
+    ],
+    "I am 20 years old.",
+    "For age, English uses BE, not have."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I like play tennis.",
+     "I like playing tennis.",
+     "I like to playing tennis."
+    ],
+    "I like playing tennis.",
+    "Like + -ing (or like TO + base verb)."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "There is many cars.",
+     "There are many cars.",
+     "There have many cars."
+    ],
+    "There are many cars.",
+    "Plural noun: there ARE."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Yesterday I go out.",
+     "Yesterday I went out.",
+     "Yesterday I goed out."
+    ],
+    "Yesterday I went out.",
+    "Past of go = went."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Her hairs are long.",
+     "Her hair is long.",
+     "Her hair are long."
+    ],
+    "Her hair is long.",
+    "Hair on your head is uncountable."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "He made me to laugh.",
+     "He made me laugh.",
+     "He made me laughing."
+    ],
+    "He made me laugh.",
+    "Make someone + base verb, no 'to'."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I have a good news.",
+     "I have good news.",
+     "I have a good new."
+    ],
+    "I have good news.",
+    "News is uncountable: no 'a'."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "She married with him.",
+     "She married him.",
+     "She married to him."
+    ],
+    "She married him.",
+    "Marry someone: no 'with', no 'to'."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "How is the weather like?",
+     "What is the weather like?",
+     "How the weather is like?"
+    ],
+    "What is the weather like?",
+    "WHAT is it like? or HOW is it?"
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I'm here since May.",
+     "I've been here since May.",
+     "I was here since May."
+    ],
+    "I've been here since May.",
+    "Since + present perfect."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Do you know where is it?",
+     "Do you know where it is?",
+     "Do you know where it's?"
+    ],
+    "Do you know where it is?",
+    "Hidden question: normal order, it is."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He's good in chess.",
+     "He's good at chess.",
+     "He's good on chess."
+    ],
+    "He's good at chess.",
+    "Good AT something."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I'm interesting in art.",
+     "I'm interested in art.",
+     "I'm interested on art."
+    ],
+    "I'm interested in art.",
+    "Interested = how you feel. Interested IN."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "I'm used to work late.",
+     "I'm used to working late.",
+     "I'm use to working late."
+    ],
+    "I'm used to working late.",
+    "Be used TO + -ing."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I suggest you to rest.",
+     "I suggest you rest.",
+     "I suggest you resting."
+    ],
+    "I suggest you rest.",
+    "Suggest (that) someone + base verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "It depends of you.",
+     "It depends on you.",
+     "It depends from you."
+    ],
+    "It depends on you.",
+    "Depend ON something."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Each of them have a car.",
+     "Each of them has a car.",
+     "Each of them having a car."
+    ],
+    "Each of them has a car.",
+    "Each is singular: each HAS."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Him and me went out.",
+     "He and I went out.",
+     "Him and I went out."
+    ],
+    "He and I went out.",
+    "Subjects: he and I (not him, not me)."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Less people came today.",
+     "Fewer people came today.",
+     "Lesser people came today."
+    ],
+    "Fewer people came today.",
+    "Things you can count: fewer, not less."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Call me when you'll land.",
+     "Call me when you land.",
+     "Call me when you landed."
+    ],
+    "Call me when you land.",
+    "Future after when: use the present."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Who's turn is it?",
+     "Whose turn is it?",
+     "Whos turn is it?"
+    ],
+    "Whose turn is it?",
+    "Whose = belongs to. Who's = who is."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "Between you and I...",
+     "Between you and me...",
+     "Between yourself and I..."
+    ],
+    "Between you and me...",
+    "After a preposition: me, not I."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He insisted to pay.",
+     "He insisted on paying.",
+     "He insisted paying."
+    ],
+    "He insisted on paying.",
+    "Insist ON + -ing."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "If I am you, I'd go.",
+     "If I were you, I'd go.",
+     "If I be you, I'd go."
+    ],
+    "If I were you, I'd go.",
+    "Advice: If I WERE you..."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I wish I have a car.",
+     "I wish I had a car.",
+     "I wish I would a car."
+    ],
+    "I wish I had a car.",
+    "Wish about now: wish + past simple."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "It's high time we leave.",
+     "It's high time we left.",
+     "It's high time we leaving."
+    ],
+    "It's high time we left.",
+    "It's high time + past simple."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "The police is coming.",
+     "The police are coming.",
+     "The polices are coming."
+    ],
+    "The police are coming.",
+    "Police is always plural: police ARE."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Never I have seen this.",
+     "Never have I seen this.",
+     "Never I saw this."
+    ],
+    "Never have I seen this.",
+    "Never at the start: swap, have I."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Yesterday I laid in bed.",
+     "Yesterday I lay in bed.",
+     "Yesterday I lied in bed."
+    ],
+    "Yesterday I lay in bed.",
+    "Lie (rest) - LAY - lain. Laid is from lay."
+   ]
+  ]
+ ],
+ "slug": "mistakes-2-easy-impossible",
+ "teaser": {
+  "picks": [
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "title": "Can You Fix These English Mistakes? 🤔 The Last One Is Impossible! #shorts"
+ }
+}

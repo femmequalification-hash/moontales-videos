@@ -68,6 +68,11 @@
    "theme": "Find The Odd Letter",
    "slug": "find-the-odd-letter-30-levels",
    "note": "made by hand in chat (oddletter.py long seed 31 + same-time Short)"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "Common English Mistakes",
+   "slug": "mistakes-2-easy-impossible"
   }
  ]
 }
