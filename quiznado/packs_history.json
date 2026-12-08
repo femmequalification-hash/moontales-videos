@@ -73,6 +73,12 @@
    "date": "2026-12-07",
    "theme": "Common English Mistakes",
    "slug": "mistakes-2-easy-impossible"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "Find The Twins",
+   "slug": "find-the-twins-24-levels",
+   "note": "made by hand in chat (twins.py long seed 51 + same-time Short), scheduled on Metricool 18:00"
   }
  ]
 }
