@@ -79,6 +79,11 @@
    "theme": "Find The Twins",
    "slug": "find-the-twins-24-levels",
    "note": "made by hand in chat (twins.py long seed 51 + same-time Short), scheduled on Metricool 18:00"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "Mental Math Test",
+   "slug": "mental-math-2-easy-impossible"
   }
  ]
 }
