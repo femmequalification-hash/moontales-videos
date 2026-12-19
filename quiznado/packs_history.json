@@ -1,105 +1,110 @@
 {
-  "runs": [
-    {
-      "date": "2026-11-01",
-      "theme": "Concentration Test",
-      "slug": "concentration-test-16-levels",
-      "note": "made by hand in chat (concentration.py long, seed 1101); Shorts on 2 and 3 Nov"
-    },
-    {
-      "date": "2026-11-04",
-      "theme": "Weight Puzzle",
-      "slug": "weight-puzzle-24-levels",
-      "note": "made by hand in chat (weights.py long, seed 41; Shorts seeds 77 and 90); Shorts on 5 and 6 Nov"
-    },
-    {
-      "date": "2026-11-07",
-      "theme": "Guess the Football Legend",
-      "slug": "guess-the-football-legend",
-      "note": "made by hand in chat (legends.py, 26 legends, seed 7); teaser Short on 8 Nov; owner posted Guess the Player (football legend) at 13:00 on 7 Nov to test that hour"
-    },
-    {
-      "date": "2026-11-10",
-      "theme": "Find The Number",
-      "slug": "find-the-number-24-levels",
-      "note": "made by hand in chat (findnum.py long, seed 11; hook-first teaser Short seed 11, same day 20:00)"
-    },
-    {
-      "date": "2026-11-13",
-      "theme": "Memory Test",
-      "slug": "memory-test-20-levels",
-      "note": "made by hand in chat (memory.py long seed 7 + teaser Short posted at the same time)"
-    },
-    {
-      "date": "2026-11-16",
-      "theme": "Plurals Test",
-      "slug": "plurals-2-easy-impossible"
-    },
-    {
-      "date": "2026-11-19",
-      "theme": "Find The Odd Emoji",
-      "slug": "find-the-odd-emoji-30-levels",
-      "note": "made by hand in chat (oddemoji.py long seed 19 + same-time Short)"
-    },
-    {
-      "date": "2026-11-22",
-      "theme": "Count Fast",
-      "slug": "count-fast-30-levels",
-      "note": "made by hand in chat (countfast.py long seed 22 + same-time Short)"
-    },
-    {
-      "date": "2026-11-25",
-      "theme": "How Many Triangles & Squares",
-      "slug": "how-many-triangles-24-levels",
-      "note": "made by hand in chat (shapes.py long + same-time Short; counts by brute force)"
-    },
-    {
-      "date": "2026-11-28",
-      "theme": "Spot the Difference",
-      "slug": "spot-the-difference-4"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "Spelling Test",
-      "slug": "spelling-test-4-easy-impossible"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "Find The Odd Letter",
-      "slug": "find-the-odd-letter-30-levels",
-      "note": "made by hand in chat (oddletter.py long seed 31 + same-time Short)"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "Common English Mistakes",
-      "slug": "mistakes-2-easy-impossible"
-    },
-    {
-      "date": "2026-12-08",
-      "theme": "Find The Twins",
-      "slug": "find-the-twins-24-levels",
-      "note": "made by hand in chat (twins.py long seed 51 + same-time Short), scheduled on Metricool 18:00"
-    },
-    {
-      "date": "2026-12-10",
-      "theme": "Mental Math Test",
-      "slug": "mental-math-2-easy-impossible"
-    },
-    {
-      "date": "2026-12-13",
-      "theme": "Opposites Test",
-      "slug": "opposites-2-easy-impossible"
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "Past Tense Test",
-      "slug": "past-tense-2-easy-impossible"
-    },
-    {
-      "date": "2026-12-16",
-      "theme": "Find The Flipped Emoji",
-      "slug": "flipemoji",
-      "note": "long 10:52 + Short, Metricool 18:30, hardest = cat row 8 col 2"
-    }
-  ]
+ "runs": [
+  {
+   "date": "2026-11-01",
+   "theme": "Concentration Test",
+   "slug": "concentration-test-16-levels",
+   "note": "made by hand in chat (concentration.py long, seed 1101); Shorts on 2 and 3 Nov"
+  },
+  {
+   "date": "2026-11-04",
+   "theme": "Weight Puzzle",
+   "slug": "weight-puzzle-24-levels",
+   "note": "made by hand in chat (weights.py long, seed 41; Shorts seeds 77 and 90); Shorts on 5 and 6 Nov"
+  },
+  {
+   "date": "2026-11-07",
+   "theme": "Guess the Football Legend",
+   "slug": "guess-the-football-legend",
+   "note": "made by hand in chat (legends.py, 26 legends, seed 7); teaser Short on 8 Nov; owner posted Guess the Player (football legend) at 13:00 on 7 Nov to test that hour"
+  },
+  {
+   "date": "2026-11-10",
+   "theme": "Find The Number",
+   "slug": "find-the-number-24-levels",
+   "note": "made by hand in chat (findnum.py long, seed 11; hook-first teaser Short seed 11, same day 20:00)"
+  },
+  {
+   "date": "2026-11-13",
+   "theme": "Memory Test",
+   "slug": "memory-test-20-levels",
+   "note": "made by hand in chat (memory.py long seed 7 + teaser Short posted at the same time)"
+  },
+  {
+   "date": "2026-11-16",
+   "theme": "Plurals Test",
+   "slug": "plurals-2-easy-impossible"
+  },
+  {
+   "date": "2026-11-19",
+   "theme": "Find The Odd Emoji",
+   "slug": "find-the-odd-emoji-30-levels",
+   "note": "made by hand in chat (oddemoji.py long seed 19 + same-time Short)"
+  },
+  {
+   "date": "2026-11-22",
+   "theme": "Count Fast",
+   "slug": "count-fast-30-levels",
+   "note": "made by hand in chat (countfast.py long seed 22 + same-time Short)"
+  },
+  {
+   "date": "2026-11-25",
+   "theme": "How Many Triangles & Squares",
+   "slug": "how-many-triangles-24-levels",
+   "note": "made by hand in chat (shapes.py long + same-time Short; counts by brute force)"
+  },
+  {
+   "date": "2026-11-28",
+   "theme": "Spot the Difference",
+   "slug": "spot-the-difference-4"
+  },
+  {
+   "date": "2026-12-01",
+   "theme": "Spelling Test",
+   "slug": "spelling-test-4-easy-impossible"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "Find The Odd Letter",
+   "slug": "find-the-odd-letter-30-levels",
+   "note": "made by hand in chat (oddletter.py long seed 31 + same-time Short)"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "Common English Mistakes",
+   "slug": "mistakes-2-easy-impossible"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "Find The Twins",
+   "slug": "find-the-twins-24-levels",
+   "note": "made by hand in chat (twins.py long seed 51 + same-time Short), scheduled on Metricool 18:00"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "Mental Math Test",
+   "slug": "mental-math-2-easy-impossible"
+  },
+  {
+   "date": "2026-12-13",
+   "theme": "Opposites Test",
+   "slug": "opposites-2-easy-impossible"
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "Past Tense Test",
+   "slug": "past-tense-2-easy-impossible"
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "Find The Flipped Emoji",
+   "slug": "flipemoji",
+   "note": "long 10:52 + Short, Metricool 18:30, hardest = cat row 8 col 2"
+  },
+  {
+   "date": "2026-12-19",
+   "theme": "Plurals Test",
+   "slug": "plurals-3-easy-impossible"
+  }
+ ]
 }
