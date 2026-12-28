@@ -1,0 +1,386 @@
+{
+ "name": "Spelling Test 5",
+ "header": "Spelling test",
+ "noun": "words",
+ "read_options": false,
+ "spoken_cycle": [
+  "Which word is spelled correctly?",
+  "Which spelling is right?",
+  "And this one?",
+  "Which one is correct?"
+ ],
+ "title": "Spelling Test 5: Easy to Impossible 🧠 32 New Words | How Far Can You Get?",
+ "about": "32 NEW English words, from easy to impossible. Which spelling is correct?",
+ "thumb": {
+  "top": "SPELLING TEST 5",
+  "card": [
+   "Rhododendrum?",
+   "Rhododendron?"
+  ]
+ },
+ "ar": "اختبار الإملاء الإنجليزي 5 من السهل إلى المستحيل — 32 كلمة جديدة!",
+ "fr": "Test d'orthographe anglaise 5 du plus facile à l'impossible — 32 nouveaux mots !",
+ "hashtags": "#SpellingTest #EnglishTest #LearnEnglish #EnglishQuiz",
+ "tags": [
+  "spelling test",
+  "english spelling",
+  "spelling test 5",
+  "commonly misspelled words",
+  "hard words to spell",
+  "english test",
+  "easy to impossible",
+  "learn english",
+  "english quiz",
+  "QuizNado07",
+  "الاملاء بالانجليزي",
+  "اختبار اللغة الانجليزية",
+  "تعلم الانجليزية",
+  "orthographe anglaise",
+  "test d'anglais",
+  "quiz anglais"
+ ],
+ "levels": [
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "Tuesday",
+     "Tusday",
+     "Teusday"
+    ],
+    "Tuesday",
+    "Tu-ES-day: don't forget the E!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "thougt",
+     "thought",
+     "thort"
+    ],
+    "thought",
+    "T-H-O-U-G-H-T: the GH is silent."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "animel",
+     "anamal",
+     "animal"
+    ],
+    "animal",
+    "An-I-mal, with an I in the middle."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "family",
+     "famly",
+     "familly"
+    ],
+    "family",
+    "Fam-I-ly, and only one L."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "elefant",
+     "elephant",
+     "elephent"
+    ],
+    "elephant",
+    "PH sounds like F: ele-PH-ant."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "docter",
+     "doktor",
+     "doctor"
+    ],
+    "doctor",
+    "Doct-OR, not -er."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "pencil",
+     "pensil",
+     "pencel"
+    ],
+    "pencil",
+    "Pen-C-IL: a C, then -IL."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "bizzy",
+     "busy",
+     "buisy"
+    ],
+    "busy",
+    "B-U-S-Y, said 'bizzy'!"
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "beleive",
+     "believe",
+     "belive"
+    ],
+    "believe",
+    "I before E: bel-IE-ve."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "buisness",
+     "bussiness",
+     "business"
+    ],
+    "business",
+    "BUS + I + NESS."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "environment",
+     "enviroment",
+     "envirnoment"
+    ],
+    "environment",
+    "Environ + ment: keep the N!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "temprature",
+     "temperature",
+     "temperture"
+    ],
+    "temperature",
+    "Tem-PER-a-ture."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "vegtable",
+     "vegetible",
+     "vegetable"
+    ],
+    "vegetable",
+    "Veg-E-table, like a table!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "knowledge",
+     "knowlege",
+     "knoledge"
+    ],
+    "knowledge",
+    "Know + ledge: silent K and D."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "immediatly",
+     "immediately",
+     "imediately"
+    ],
+    "immediately",
+    "Double M, and keep the E: immediate-ly."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "succesful",
+     "successfull",
+     "successful"
+    ],
+    "successful",
+    "Double C, double S, one L at the end."
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "millennium",
+     "millenium",
+     "milennium"
+    ],
+    "millennium",
+    "Double L and double N."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "reccomend",
+     "recommend",
+     "recomend"
+    ],
+    "recommend",
+    "One C, double M: re-C-OMM-end."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "commitee",
+     "comittee",
+     "committee"
+    ],
+    "committee",
+    "Double M, double T, double E!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "indispensable",
+     "indispensible",
+     "indispensibel"
+    ],
+    "indispensable",
+    "It ends in -ABLE."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "threshhold",
+     "threshold",
+     "thresold"
+    ],
+    "threshold",
+    "Thresh + old: just one H in the middle."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Mediteranean",
+     "Meditteranean",
+     "Mediterranean"
+    ],
+    "Mediterranean",
+    "One D, one T, double R."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "unnecessary",
+     "unecessary",
+     "unneccessary"
+    ],
+    "unnecessary",
+    "UN + necessary: double N."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Portugese",
+     "Portuguese",
+     "Portugueze"
+    ],
+    "Portuguese",
+    "Portu-GUE-se, like Portugal."
+   ]
+  ],
+  [
+   [
+    "Which word is spelled correctly?",
+    [
+     "phsychology",
+     "psycology",
+     "psychology"
+    ],
+    "psychology",
+    "Silent P: PSY-CH-ology."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "renaissance",
+     "renaisance",
+     "rennaissance"
+    ],
+    "renaissance",
+    "One N, double S: re-NAISS-ance."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Cincinatti",
+     "Cincinnati",
+     "Cinncinati"
+    ],
+    "Cincinnati",
+    "Cin-ciNN-a-Ti: double N, one T."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Antartica",
+     "Antarctia",
+     "Antarctica"
+    ],
+    "Antarctica",
+    "Ant-ARC-tica: don't drop the C!"
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "cappuccino",
+     "cappucino",
+     "capuccino"
+    ],
+    "cappuccino",
+    "Double P and double C."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Edinborough",
+     "Edinburgh",
+     "Edinbourgh"
+    ],
+    "Edinburgh",
+    "Edin-BURGH, said 'Edin-burra'."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "Killimanjaro",
+     "Kilimanjiro",
+     "Kilimanjaro"
+    ],
+    "Kilimanjaro",
+    "Kili-MAN-jaro: one L."
+   ],
+   [
+    "Which word is spelled correctly?",
+    [
+     "rhododendrum",
+     "rhododendron",
+     "rhododendren"
+    ],
+    "rhododendron",
+    "Rhodo-DENDRON: Greek for 'rose tree'."
+   ]
+  ]
+ ],
+ "slug": "spelling-test-5-easy-impossible",
+ "teaser": {
+  "picks": [
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "title": "Can You Spell The Last One? 🤯 Answer In The Full Video! #shorts"
+ }
+}
