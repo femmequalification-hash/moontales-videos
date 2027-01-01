@@ -1,0 +1,386 @@
+{
+ "name": "Common English Mistakes 3",
+ "header": "Which is correct?",
+ "noun": "questions",
+ "read_options": true,
+ "spoken_cycle": [
+  "Which one is correct?",
+  "Which sentence is correct?",
+  "And this one?",
+  "Which one is right?"
+ ],
+ "title": "Common English Mistakes 3: Easy to Impossible ❌ 32 New Questions | Can You Beat Level 32?",
+ "about": "32 NEW common English mistakes, from easy to impossible. Which sentence is correct?",
+ "thumb": {
+  "top": "ENGLISH MISTAKES 3",
+  "card": [
+   "\"Yesterday she lead us\"",
+   "or",
+   "\"she led us\"?"
+  ]
+ },
+ "ar": "أخطاء شائعة في اللغة الإنجليزية 3 من السهل إلى المستحيل — 32 سؤالا جديدا!",
+ "fr": "Les erreurs d'anglais les plus courantes 3, du plus facile à l'impossible — 32 nouvelles questions !",
+ "hashtags": "#EnglishMistakes #EnglishTest #LearnEnglish #EnglishGrammar",
+ "tags": [
+  "common english mistakes",
+  "english mistakes 3",
+  "which one is correct",
+  "english grammar test",
+  "easy to impossible",
+  "english test",
+  "learn english",
+  "english quiz",
+  "QuizNado07",
+  "أخطاء شائعة في الانجليزية",
+  "اختبار اللغة الانجليزية",
+  "تعلم الانجليزية",
+  "erreurs en anglais",
+  "test d'anglais",
+  "grammaire anglaise"
+ ],
+ "levels": [
+  [
+   [
+    "Which one is correct?",
+    [
+     "He work here.",
+     "He works here.",
+     "He working here."
+    ],
+    "He works here.",
+    "He/she/it: add -s to the verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I have hungry.",
+     "I am hungry.",
+     "I hungry."
+    ],
+    "I am hungry.",
+    "Hungry is an adjective: use BE."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Can I have two apple?",
+     "Can I have two apples?",
+     "Can I has two apples?"
+    ],
+    "Can I have two apples?",
+    "Two = plural apples; can + have."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Does he speaks French?",
+     "Does he speak French?",
+     "Do he speak French?"
+    ],
+    "Does he speak French?",
+    "After does, use the base verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I am born in 1999.",
+     "I was born in 1999.",
+     "I borned in 1999."
+    ],
+    "I was born in 1999.",
+    "Birth is in the past: I WAS born."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Listen me!",
+     "Listen to me!",
+     "Listen at me!"
+    ],
+    "Listen to me!",
+    "Listen TO someone."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I have a umbrella.",
+     "I have an umbrella.",
+     "I have an umbrellas."
+    ],
+    "I have an umbrella.",
+    "Before a vowel sound, use AN."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He has two childs.",
+     "He has two children.",
+     "He has two childrens."
+    ],
+    "He has two children.",
+    "One child, two children."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "I'm afraid from dogs.",
+     "I'm afraid of dogs.",
+     "I'm afraid on dogs."
+    ],
+    "I'm afraid of dogs.",
+    "Afraid OF something."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "It's too much hot.",
+     "It's very hot.",
+     "It's very much hot."
+    ],
+    "It's very hot.",
+    "Before an adjective, use very."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Let me to know.",
+     "Let me know.",
+     "Let me knowing."
+    ],
+    "Let me know.",
+    "Let someone + base verb, no 'to'."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He's married with a nurse.",
+     "He's married to a nurse.",
+     "He's married at a nurse."
+    ],
+    "He's married to a nurse.",
+    "Be married TO someone."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I arrived to London.",
+     "I arrived in London.",
+     "I arrived at London."
+    ],
+    "I arrived in London.",
+    "Arrive IN a city or country."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I live here for years.",
+     "I've lived here for years.",
+     "I'm living here for years."
+    ],
+    "I've lived here for years.",
+    "For + a period up to now: present perfect."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I borrowed him a pen.",
+     "I borrowed a pen from him.",
+     "I lent a pen from him."
+    ],
+    "I borrowed a pen from him.",
+    "Borrow FROM someone. Lend TO someone."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "She gave me an advice.",
+     "She gave me some advice.",
+     "She gave me some advices."
+    ],
+    "She gave me some advice.",
+    "Advice is uncountable: no 'an', no -s."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "I look forward to go.",
+     "I look forward to going.",
+     "I look forward going."
+    ],
+    "I look forward to going.",
+    "Look forward TO + -ing."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I'd rather to stay home.",
+     "I'd rather stay home.",
+     "I'd rather staying home."
+    ],
+    "I'd rather stay home.",
+    "Would rather + base verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He's the man which called.",
+     "He's the man who called.",
+     "He's the man whom called."
+    ],
+    "He's the man who called.",
+    "For people who DO the action: who."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Physics are my subject.",
+     "Physics is my subject.",
+     "Physic is my subject."
+    ],
+    "Physics is my subject.",
+    "Physics is singular, like news."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He denied to steal it.",
+     "He denied stealing it.",
+     "He denied steal it."
+    ],
+    "He denied stealing it.",
+    "Deny + -ing."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "You should of told me.",
+     "You should have told me.",
+     "You should had told me."
+    ],
+    "You should have told me.",
+    "Should HAVE + past participle, never 'of'."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "The book is laying there.",
+     "The book is lying there.",
+     "The book is lain there."
+    ],
+    "The book is lying there.",
+    "Lie = be flat (no object). Lay = put."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Don't loose your keys.",
+     "Don't lose your keys.",
+     "Don't lost your keys."
+    ],
+    "Don't lose your keys.",
+    "Lose = not find. Loose = not tight."
+   ]
+  ],
+  [
+   [
+    "Which one is correct?",
+    [
+     "It won't effect me.",
+     "It won't affect me.",
+     "It won't affects me."
+    ],
+    "It won't affect me.",
+    "Affect = verb. Effect = noun."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "I advice you to wait.",
+     "I advise you to wait.",
+     "I advise you waiting."
+    ],
+    "I advise you to wait.",
+    "Advise = verb. Advice = noun."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Time has past quickly.",
+     "Time has passed quickly.",
+     "Time has pasted quickly."
+    ],
+    "Time has passed quickly.",
+    "Verb pass - passed. Past is not a verb."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Prices have raised.",
+     "Prices have risen.",
+     "Prices have rose."
+    ],
+    "Prices have risen.",
+    "Rise - rose - risen (no object)."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "She paid me a complement.",
+     "She paid me a compliment.",
+     "She paid me a complimint."
+    ],
+    "She paid me a compliment.",
+    "Compliment = nice words. Complement = fit."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "The car was stationery.",
+     "The car was stationary.",
+     "The car was stationairy."
+    ],
+    "The car was stationary.",
+    "Stationary = not moving. Stationery = paper."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "He hanged the picture.",
+     "He hung the picture.",
+     "He hunged the picture."
+    ],
+    "He hung the picture.",
+    "Hang a picture: past = HUNG."
+   ],
+   [
+    "Which one is correct?",
+    [
+     "Yesterday she lead us.",
+     "Yesterday she led us.",
+     "Yesterday she leaded us."
+    ],
+    "Yesterday she led us.",
+    "Past of lead = LED (not lead)."
+   ]
+  ]
+ ],
+ "slug": "mistakes-3-easy-impossible",
+ "teaser": {
+  "picks": [
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "title": "Can You Spot The Mistake? 😱 Nobody Gets The Last One! #shorts"
+ }
+}
