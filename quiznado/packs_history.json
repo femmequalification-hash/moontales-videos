@@ -137,7 +137,13 @@
       "date": "2027-01-02",
       "theme": "Follow The Red Sheep",
       "slug": "sheep",
-      "note": "idea from a viral reel; long 12:15 + Short, Metricool 13:30, Short answer = number 6"
+      "note": "idea from a viral reel; long 12:15 + Short, Metricool 13:30, Short answer = number 6 — CANCELLED (set to draft), replaced by Don't Get Distracted"
+    },
+    {
+      "date": "2027-01-02",
+      "theme": "Don't Get Distracted",
+      "slug": "distract",
+      "note": "6 scenes, track + background-event question + rewind; long 14:52 + Short, Metricool 18:00, Short answer Q1=1, Q2=B (3 sheep)"
     }
   ]
 }
